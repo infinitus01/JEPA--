@@ -47,6 +47,19 @@
 
 **English note.** Our HOLD decision is tied to the evidence required for the particular claim, not automatically to the upstream benchmark. R5-E used a fixed independent 2° correct-ray-residual gate with scene-isolated calibration. Near-perfect ranking contrasted with low precision pass counts and a shuffled-calibration negative control. We therefore retain evidence of readable direction-related information while withholding the stronger precise-localization claim. This is a documentation-only revision; it does not change the experimental data or retrospectively assert preregistration.
 
+### HOLD 解除條件 / Exit criteria (R0.2 documentation, 2026-12-26)
+
+針對 R5-E 的精確定位主張，下一輪解除 `HOLD: precision` 須同時滿足以下條件：
+
+1. **獨立新場景盲測：** 測試影像與場景不得參與校準、參數調整或選擇讀出器；在揭曉答案前固定資料分割、模型與讀出方式。
+2. **單題精度門檻：** 沿用 R5-E 的獨立驗收定義：候選須為唯一正解，且正解光線角殘差 ≤ 2°。方向排名、單題精度、對稱／無錨點的多解與合理拒答分開報告，不以 Top-1 代替精度。
+3. **整體通過門檻：** 在新一輪實驗開始前依目標用途凍結最低合格比例、樣本數、分母、場景分組、失敗／未知的處理方式及不確定性評估。目前尚未指定整體通過比例，不將任何示例數字視為已生效的規格，也不事後選擇門檻。
+4. **負對照及可重現性：** 保留打亂校準位置的負對照，預先定義其驗收方式；封存來源、模型／特徵版本、程式、參數、逐題輸出及判分規則，由獨立重播核對結果。若主張涉及模型本身推論或真機泛化，還須提供相應實跑證據，不能只以封存特徵重播代替。
+
+只有在所主張的範圍內滿足上述已凍結條件，才可解除 HOLD 並標記 PASS；未完成必要查證或缺少證據時維持 HOLD。已進行且不符合預先指定條件的測試記為該條件 FAIL，不外推為模型全面失敗。以上為未來驗收要求，不改動 R5-E 的歷史數據、測試門檻或現有 HOLD 判定。
+
+**English summary of exit criteria:** Use genuinely held-out scenes; retain the unique-correct-solution and correct-ray residual ≤2° per-case criterion; predefine the aggregate pass threshold, sample/denominator rules and uncertainty handling before the next run; retain negative controls and independently replay the evidence. No aggregate percentage has yet been adopted. The R5-E precision claim remains HOLD until its relevant predeclared criteria are satisfied.
+
 ## Provenance and reproduction
 `PROVENANCE.json` 為每個選入檔案保存來源封存名稱、原成員、來源 SHA-256 與資料 SHA-256。 `SHA256SUMS.txt` 可用 `sha256sum -c SHA256SUMS.txt` 核對本版。不把數據檔存在等同於已獨立驗證全部底層模型推論。合成研究和模型實測資料分開；繼續擴充時用新版本、新場景與預先凍結判準。
 
