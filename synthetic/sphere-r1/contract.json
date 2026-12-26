@@ -1,0 +1,53 @@
+{
+  "id": "Sphere-WM-R1",
+  "mode": "AUTO_RESEARCH",
+  "template_only": false,
+  "scope": "Synthetic deterministic two-pot control, not Sphere-WM or LIBERO replay",
+  "source": "https://zenodo.org/records/25533379",
+  "repo": "https://github.com/William-muskus/sphere-wm",
+  "commit": "ef9372b3460a4b887beb9553499f3d841d973564",
+  "paper_sha256": "881FBA58D1DEE567261A5CF5A984A6134CDDCC78163D2F117FD1C9F93D345410",
+  "source_code_sha256": "B5A02ACE8E8CE9C5304A7170B2C6F7FC6F8A1A6A9BD31CC1B8C2C8DC34E1E11D",
+  "notebook_sha256": "9C8AFC18449CA57EA982C33D11C77C86844731AF116F2173AECFFB547D690300",
+  "factors": [
+    "active-object normalized mean versus explicit two slots",
+    "budget 320 versus 520 simulator steps"
+  ],
+  "durations": [
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240,
+    260,
+    280,
+    300
+  ],
+  "primary": "all 144 ordered duration pairs, both pots initially off-stove, success after both physically placed",
+  "controls": [
+    "count-preserving fixed-denominator global pooling",
+    "always issue identical next-pot primitive until true environment success",
+    "single-pot control",
+    "one-pot-already-placed control"
+  ],
+  "invariants": [
+    "Same environment and action primitive across arms; same durations and starting state across paired trials",
+    "Ground-truth evaluator separate from representation; no secret answer supplied to encoder; no-op when current latent equals goal latent",
+    "All unique pairs included, no posthoc exclusions"
+  ],
+  "max_cpu_threads": 1,
+  "wall_budget_sec": 300,
+  "verification_budget_sec": 300,
+  "no_GPU": true,
+  "no_network_during_run": true,
+  "no_successor": true,
+  "review": "Independent analytic checker implementation; not independent human/agent or hidden examiner",
+  "gates": [
+    "Primary raw 576 rows; control rows separate; validate exact paired conditions and analytic result",
+    "Source reproduction HOLD absent official public Task8 checkpoint and implemented object slots; no claim about actual LIBERO causality"
+  ]
+}

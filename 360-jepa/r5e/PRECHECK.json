@@ -1,0 +1,40 @@
+{
+ "baseline_input_hashes": {
+  "data\\frames.npz": "32ebe02325cb4be1a73c93ab23fa559333c58ff52e47bb6e4e64a8e0d7c2b898",
+  "data\\keys.json": "7ba04601313bc50605ba9ee1f0b846b30669b6a955d8981ee3cb62b3308eec47",
+  "data\\pairs.json": "66da6ccf995ac2759dc4adfdb6ef19d73c32fcbde7bef40287008473348eb085",
+  "data\\references.json": "ad8f14d9cbabbde8e4c7d77b0f8af6fcf10e676be21720806241dedc3b0dec0f",
+  "threeway_DINO_20261219_162254_977\\tensors\\C.npz": "fcae30b7159f3a42b56caf9e77aaba99442b469128c0ab24e186f7203368a6b0",
+  "threeway_DINO_20261219_162254_977\\tensors\\DINO.npz": "04ad394786c24634237f6ad85565911fb83f3b0e49020fe615f47f3c3a7e2919",
+  "threeway_DINO_20261219_162254_977\\tensors\\P.npz": "bb28613f86ace61d59355219499472b16d5b894ff034d5dec7d7e13a533ee116"
+ },
+ "duplicate_frames_across_scenes": 0,
+ "frames_by_scene": [
+  15,
+  15,
+  15,
+  15,
+  14,
+  15
+ ],
+ "geometry_exact": 66,
+ "hashes_passed": 18,
+ "receipt_sha256": "1868e13655fd27174e7e6e0043f92d8a6748389df40197f4befa15468b7d0f82",
+ "rgb_exact_unique": 37,
+ "rgb_median_deg": 1.398383955212533,
+ "rgb_top1": 48,
+ "test_scenes": [
+  [
+   0,
+   1
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   4,
+   5
+  ]
+ ]
+}

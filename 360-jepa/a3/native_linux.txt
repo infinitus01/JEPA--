@@ -1,0 +1,5 @@
+Python 3.12.16 linux NumPy 2.3.5
+Identical position decisions including abstentions 144 / 144
+Unequal position records 139 Unequal cosines 1842 / 3360 Max abs error 3.3306690738754696e-16
+ORIGINAL VALIDATOR STOP: positions result mismatch
+exit code 1

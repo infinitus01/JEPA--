@@ -1,0 +1,386 @@
+{
+  "conditional": {
+    "count": {
+      "correct": 6,
+      "total": 12,
+      "ambiguous_retained": 0,
+      "pairs": 6,
+      "both_gained": 6,
+      "mean_gain": 0.009473634883761406,
+      "mean_shared_candidate_mass_vocab": 0.42609850068887073,
+      "details": [
+        {
+          "id": "811ff201276b0e50",
+          "truth": "one",
+          "p_true_prior": 0.0017099701799452305,
+          "p_true_reveal": 0.015226326882839203,
+          "hit": false
+        },
+        {
+          "id": "89f0bc70f8dae3f3",
+          "truth": "two",
+          "p_true_prior": 0.9982900023460388,
+          "p_true_reveal": 0.9992498755455017,
+          "hit": true
+        },
+        {
+          "id": "a4b53c00a8f14b5e",
+          "truth": "one",
+          "p_true_prior": 0.003197195241227746,
+          "p_true_reveal": 0.02155635692179203,
+          "hit": false
+        },
+        {
+          "id": "715de473e07c8c10",
+          "truth": "two",
+          "p_true_prior": 0.996802806854248,
+          "p_true_reveal": 0.9986237287521362,
+          "hit": true
+        },
+        {
+          "id": "d4afc0379988d8cf",
+          "truth": "one",
+          "p_true_prior": 0.0028928525280207396,
+          "p_true_reveal": 0.021170975640416145,
+          "hit": false
+        },
+        {
+          "id": "db66ff2740d0f111",
+          "truth": "two",
+          "p_true_prior": 0.997107207775116,
+          "p_true_reveal": 0.9990890026092529,
+          "hit": true
+        },
+        {
+          "id": "fccbe5b7641471a8",
+          "truth": "one",
+          "p_true_prior": 0.0021551463287323713,
+          "p_true_reveal": 0.01640852726995945,
+          "hit": false
+        },
+        {
+          "id": "73bc42e95d9d3845",
+          "truth": "two",
+          "p_true_prior": 0.9978448152542114,
+          "p_true_reveal": 0.9991911053657532,
+          "hit": true
+        },
+        {
+          "id": "1c135b02aa1a2d69",
+          "truth": "one",
+          "p_true_prior": 0.002393864095211029,
+          "p_true_reveal": 0.01750798150897026,
+          "hit": false
+        },
+        {
+          "id": "3291f9905e350989",
+          "truth": "two",
+          "p_true_prior": 0.9976061582565308,
+          "p_true_reveal": 0.999279797077179,
+          "hit": true
+        },
+        {
+          "id": "50639f11a14a2a8a",
+          "truth": "one",
+          "p_true_prior": 0.003494830569252372,
+          "p_true_reveal": 0.02757822349667549,
+          "hit": false
+        },
+        {
+          "id": "209915541d693b69",
+          "truth": "two",
+          "p_true_prior": 0.9965051412582397,
+          "p_true_reveal": 0.9988017082214355,
+          "hit": true
+        }
+      ]
+    },
+    "motion": {
+      "correct": 6,
+      "total": 12,
+      "ambiguous_retained": 6,
+      "pairs": 6,
+      "both_gained": 0,
+      "mean_gain": 0.0017466843128204346,
+      "mean_shared_candidate_mass_vocab": 0.001391899985416482,
+      "details": [
+        {
+          "id": "25a07bff8539adde",
+          "truth": "left",
+          "p_true_prior": 0.46529069542884827,
+          "p_true_reveal": 0.41087284684181213,
+          "hit": false
+        },
+        {
+          "id": "6a291d7a25968941",
+          "truth": "right",
+          "p_true_prior": 0.5347093343734741,
+          "p_true_reveal": 0.600465714931488,
+          "hit": true
+        },
+        {
+          "id": "0f91cc57a41acf4a",
+          "truth": "left",
+          "p_true_prior": 0.38631659746170044,
+          "p_true_reveal": 0.33710911870002747,
+          "hit": false
+        },
+        {
+          "id": "e789f51fa3df270f",
+          "truth": "right",
+          "p_true_prior": 0.6136834025382996,
+          "p_true_reveal": 0.6503465175628662,
+          "hit": true
+        },
+        {
+          "id": "42ad8ccad5197be2",
+          "truth": "left",
+          "p_true_prior": 0.4120238721370697,
+          "p_true_reveal": 0.34067901968955994,
+          "hit": false
+        },
+        {
+          "id": "8edad8a2406b7173",
+          "truth": "right",
+          "p_true_prior": 0.5879761576652527,
+          "p_true_reveal": 0.6473267674446106,
+          "hit": true
+        },
+        {
+          "id": "63d35e66b4c81d91",
+          "truth": "left",
+          "p_true_prior": 0.4349949359893799,
+          "p_true_reveal": 0.3824337422847748,
+          "hit": false
+        },
+        {
+          "id": "e7e98c5e1a49a46f",
+          "truth": "right",
+          "p_true_prior": 0.5650050640106201,
+          "p_true_reveal": 0.6329889893531799,
+          "hit": true
+        },
+        {
+          "id": "295190e9bc9d42e7",
+          "truth": "left",
+          "p_true_prior": 0.42248833179473877,
+          "p_true_reveal": 0.34083905816078186,
+          "hit": false
+        },
+        {
+          "id": "981128491af3f1c8",
+          "truth": "right",
+          "p_true_prior": 0.5775116682052612,
+          "p_true_reveal": 0.6731005907058716,
+          "hit": true
+        },
+        {
+          "id": "ea3d9bb2ce8a219f",
+          "truth": "left",
+          "p_true_prior": 0.4497718811035156,
+          "p_true_reveal": 0.3586234748363495,
+          "hit": false
+        },
+        {
+          "id": "d048c1dc78860e12",
+          "truth": "right",
+          "p_true_prior": 0.5502281188964844,
+          "p_true_reveal": 0.646174430847168,
+          "hit": true
+        }
+      ]
+    }
+  },
+  "mixture_conditional": {
+    "count": {
+      "correct": 6,
+      "total": 12,
+      "ambiguous_retained": 0,
+      "pairs": 6,
+      "both_gained": 6,
+      "mean_gain": 0.00902684266717794,
+      "mean_shared_candidate_mass_vocab": 0.42609850068887073,
+      "details": [
+        {
+          "id": "811ff201276b0e50",
+          "truth": "one",
+          "p_true_prior": 0.0016355070983991027,
+          "p_true_reveal": 0.014533921144902706,
+          "hit": false
+        },
+        {
+          "id": "89f0bc70f8dae3f3",
+          "truth": "two",
+          "p_true_prior": 0.9983645081520081,
+          "p_true_reveal": 0.9992862343788147,
+          "hit": true
+        },
+        {
+          "id": "a4b53c00a8f14b5e",
+          "truth": "one",
+          "p_true_prior": 0.0030583792831748724,
+          "p_true_reveal": 0.020555919036269188,
+          "hit": false
+        },
+        {
+          "id": "715de473e07c8c10",
+          "truth": "two",
+          "p_true_prior": 0.9969416260719299,
+          "p_true_reveal": 0.998691976070404,
+          "hit": true
+        },
+        {
+          "id": "d4afc0379988d8cf",
+          "truth": "one",
+          "p_true_prior": 0.00276225246489048,
+          "p_true_reveal": 0.02009572833776474,
+          "hit": false
+        },
+        {
+          "id": "db66ff2740d0f111",
+          "truth": "two",
+          "p_true_prior": 0.9972376823425293,
+          "p_true_reveal": 0.9991303086280823,
+          "hit": true
+        },
+        {
+          "id": "fccbe5b7641471a8",
+          "truth": "one",
+          "p_true_prior": 0.002059450140222907,
+          "p_true_reveal": 0.015618818812072277,
+          "hit": false
+        },
+        {
+          "id": "73bc42e95d9d3845",
+          "truth": "two",
+          "p_true_prior": 0.9979404807090759,
+          "p_true_reveal": 0.9992275238037109,
+          "hit": true
+        },
+        {
+          "id": "1c135b02aa1a2d69",
+          "truth": "one",
+          "p_true_prior": 0.002291793702170253,
+          "p_true_reveal": 0.016704054549336433,
+          "hit": false
+        },
+        {
+          "id": "3291f9905e350989",
+          "truth": "two",
+          "p_true_prior": 0.9977082014083862,
+          "p_true_reveal": 0.9993119239807129,
+          "hit": true
+        },
+        {
+          "id": "50639f11a14a2a8a",
+          "truth": "one",
+          "p_true_prior": 0.003347278805449605,
+          "p_true_reveal": 0.026307670399546623,
+          "hit": false
+        },
+        {
+          "id": "209915541d693b69",
+          "truth": "two",
+          "p_true_prior": 0.9966527819633484,
+          "p_true_reveal": 0.9988579750061035,
+          "hit": true
+        }
+      ]
+    },
+    "motion": {
+      "correct": 6,
+      "total": 12,
+      "ambiguous_retained": 6,
+      "pairs": 6,
+      "both_gained": 0,
+      "mean_gain": 0.0015519559383392334,
+      "mean_shared_candidate_mass_vocab": 0.001391899985416482,
+      "details": [
+        {
+          "id": "25a07bff8539adde",
+          "truth": "left",
+          "p_true_prior": 0.4600505530834198,
+          "p_true_reveal": 0.4052090048789978,
+          "hit": false
+        },
+        {
+          "id": "6a291d7a25968941",
+          "truth": "right",
+          "p_true_prior": 0.5399494171142578,
+          "p_true_reveal": 0.6055924892425537,
+          "hit": true
+        },
+        {
+          "id": "0f91cc57a41acf4a",
+          "truth": "left",
+          "p_true_prior": 0.38175490498542786,
+          "p_true_reveal": 0.3321290612220764,
+          "hit": false
+        },
+        {
+          "id": "e789f51fa3df270f",
+          "truth": "right",
+          "p_true_prior": 0.6182451248168945,
+          "p_true_reveal": 0.6548988223075867,
+          "hit": true
+        },
+        {
+          "id": "42ad8ccad5197be2",
+          "truth": "left",
+          "p_true_prior": 0.40814727544784546,
+          "p_true_reveal": 0.3373069167137146,
+          "hit": false
+        },
+        {
+          "id": "8edad8a2406b7173",
+          "truth": "right",
+          "p_true_prior": 0.5918527245521545,
+          "p_true_reveal": 0.6503421664237976,
+          "hit": true
+        },
+        {
+          "id": "63d35e66b4c81d91",
+          "truth": "left",
+          "p_true_prior": 0.43072694540023804,
+          "p_true_reveal": 0.37808656692504883,
+          "hit": false
+        },
+        {
+          "id": "e7e98c5e1a49a46f",
+          "truth": "right",
+          "p_true_prior": 0.5692729949951172,
+          "p_true_reveal": 0.6371035575866699,
+          "hit": true
+        },
+        {
+          "id": "295190e9bc9d42e7",
+          "truth": "left",
+          "p_true_prior": 0.4181285798549652,
+          "p_true_reveal": 0.33671945333480835,
+          "hit": false
+        },
+        {
+          "id": "981128491af3f1c8",
+          "truth": "right",
+          "p_true_prior": 0.5818713903427124,
+          "p_true_reveal": 0.6769403219223022,
+          "hit": true
+        },
+        {
+          "id": "ea3d9bb2ce8a219f",
+          "truth": "left",
+          "p_true_prior": 0.4454178810119629,
+          "p_true_reveal": 0.3548414409160614,
+          "hit": false
+        },
+        {
+          "id": "d048c1dc78860e12",
+          "truth": "right",
+          "p_true_prior": 0.5545821189880371,
+          "p_true_reveal": 0.6494535803794861,
+          "hit": true
+        }
+      ]
+    }
+  }
+}

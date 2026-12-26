@@ -1,0 +1,157 @@
+{
+  "DINO_only_hits": [],
+  "JEPA_hits": {
+    "C": [
+      28,
+      30,
+      46,
+      47
+    ],
+    "CP": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      26,
+      32,
+      34,
+      38,
+      39,
+      42,
+      44,
+      48,
+      49,
+      51,
+      52,
+      53,
+      55,
+      57,
+      58,
+      65
+    ],
+    "P": [
+      5,
+      16,
+      21,
+      29
+    ],
+    "neither": [
+      6,
+      11,
+      22,
+      24,
+      27,
+      33,
+      37,
+      45,
+      56,
+      62,
+      63
+    ]
+  },
+  "model_stats": {
+    "C": {
+      "all_24_fell": 4,
+      "by_scene": [
+        3,
+        5,
+        5,
+        5,
+        8,
+        7
+      ],
+      "gain_top": 33,
+      "hit_negative": 2,
+      "hit_positive": 31,
+      "n": 48,
+      "needs_change": 46,
+      "raw_correct": [
+        29,
+        55
+      ],
+      "switches": [],
+      "truth_score_up": 43,
+      "unchanged": 48,
+      "with_light_top": 2,
+      "wrong_unchanged": 46,
+      "wrong_unchanged_gain_top": 32
+    },
+    "DINO": {
+      "all_24_fell": 46,
+      "by_scene": [
+        0,
+        1,
+        0,
+        2,
+        4,
+        2
+      ],
+      "gain_top": 9,
+      "hit_negative": 8,
+      "hit_positive": 1,
+      "n": 48,
+      "needs_change": 46,
+      "raw_correct": [
+        29,
+        55
+      ],
+      "switches": [
+        10,
+        48
+      ],
+      "truth_score_up": 1,
+      "unchanged": 46,
+      "with_light_top": 2,
+      "wrong_unchanged": 44,
+      "wrong_unchanged_gain_top": 6
+    },
+    "P": {
+      "all_24_fell": 21,
+      "by_scene": [
+        3,
+        6,
+        6,
+        4,
+        7,
+        7
+      ],
+      "gain_top": 33,
+      "hit_negative": 13,
+      "hit_positive": 20,
+      "n": 48,
+      "needs_change": 46,
+      "raw_correct": [
+        29,
+        55
+      ],
+      "switches": [],
+      "truth_score_up": 23,
+      "unchanged": 48,
+      "with_light_top": 2,
+      "wrong_unchanged": 46,
+      "wrong_unchanged_gain_top": 31
+    }
+  },
+  "receipt_hashes_verified": 18,
+  "same_wrong_JEPA": [
+    6,
+    11,
+    22,
+    27,
+    33,
+    37,
+    56,
+    63
+  ],
+  "signed_changes_checked": 3456,
+  "source_sha256": "57a7569c1af05d2c4f8e7bc2cfcc26bde148e0635f48f64c970cb139977435e6"
+}

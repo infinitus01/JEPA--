@@ -1,0 +1,4 @@
+﻿model,position_hit,position_wrong,position_no_answer,local_hit,true_up,true_down,wrong_down,wrong_total,mask_geometry_ceiling,min_local_margin
+DINO,42,3,3,48,47,1,1104,1104,47,0.0005375651915207058
+C,48,0,0,48,16,32,1104,1104,48,0.0018637430828595258
+P,47,0,1,48,30,18,1104,1104,48,0.0015374569706796404

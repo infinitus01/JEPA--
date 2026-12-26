@@ -1,0 +1,52 @@
+{
+  "none": {
+    "pairs": 128,
+    "same_clips": 128,
+    "same_frames": 1024,
+    "frames": 1024,
+    "anchor_correct": 0,
+    "anchor_unknown": 256,
+    "clips": 256
+  },
+  "world_fixed": {
+    "pairs": 128,
+    "same_clips": 0,
+    "same_frames": 128,
+    "frames": 1024,
+    "anchor_correct": 256,
+    "anchor_unknown": 0,
+    "clips": 256
+  },
+  "background_locked": {
+    "pairs": 128,
+    "same_clips": 128,
+    "same_frames": 1024,
+    "frames": 1024,
+    "anchor_correct": 128,
+    "anchor_unknown": 0,
+    "clips": 256
+  },
+  "occluded": {
+    "pairs": 128,
+    "same_clips": 128,
+    "same_frames": 1024,
+    "frames": 1024,
+    "anchor_correct": 0,
+    "anchor_unknown": 256,
+    "clips": 256
+  },
+  "angle_simulated": {
+    "independent_valid": {
+      "correct": 256,
+      "unknown": 0
+    },
+    "known_missing": {
+      "correct": 0,
+      "unknown": 256
+    },
+    "unrecognized_command_echo": {
+      "correct": 128,
+      "false_turn": 128
+    }
+  }
+}

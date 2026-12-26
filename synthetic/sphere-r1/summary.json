@@ -1,0 +1,218 @@
+[
+  {
+    "category": "primary",
+    "arm": "mean_active",
+    "budget": 320,
+    "n": 144,
+    "success": 0,
+    "alias_stop": 144,
+    "timeout": 0
+  },
+  {
+    "category": "primary",
+    "arm": "mean_active",
+    "budget": 520,
+    "n": 144,
+    "success": 0,
+    "alias_stop": 144,
+    "timeout": 0
+  },
+  {
+    "category": "primary",
+    "arm": "slots",
+    "budget": 320,
+    "n": 144,
+    "success": 45,
+    "alias_stop": 0,
+    "timeout": 99
+  },
+  {
+    "category": "primary",
+    "arm": "slots",
+    "budget": 520,
+    "n": 144,
+    "success": 134,
+    "alias_stop": 0,
+    "timeout": 10
+  },
+  {
+    "category": "control",
+    "arm": "fixed_mean",
+    "budget": 320,
+    "n": 144,
+    "success": 45,
+    "alias_stop": 0,
+    "timeout": 99
+  },
+  {
+    "category": "control",
+    "arm": "fixed_mean",
+    "budget": 520,
+    "n": 144,
+    "success": 134,
+    "alias_stop": 0,
+    "timeout": 10
+  },
+  {
+    "category": "control",
+    "arm": "open_loop",
+    "budget": 320,
+    "n": 144,
+    "success": 45,
+    "alias_stop": 0,
+    "timeout": 99
+  },
+  {
+    "category": "control",
+    "arm": "open_loop",
+    "budget": 520,
+    "n": 144,
+    "success": 134,
+    "alias_stop": 0,
+    "timeout": 10
+  },
+  {
+    "category": "single",
+    "arm": "mean_active",
+    "budget": 320,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "single",
+    "arm": "mean_active",
+    "budget": 520,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "single",
+    "arm": "slots",
+    "budget": 320,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "single",
+    "arm": "slots",
+    "budget": 520,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "single",
+    "arm": "fixed_mean",
+    "budget": 320,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "single",
+    "arm": "fixed_mean",
+    "budget": 520,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "single",
+    "arm": "open_loop",
+    "budget": 320,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "single",
+    "arm": "open_loop",
+    "budget": 520,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "one_already",
+    "arm": "mean_active",
+    "budget": 320,
+    "n": 12,
+    "success": 0,
+    "alias_stop": 12,
+    "timeout": 0
+  },
+  {
+    "category": "one_already",
+    "arm": "mean_active",
+    "budget": 520,
+    "n": 12,
+    "success": 0,
+    "alias_stop": 12,
+    "timeout": 0
+  },
+  {
+    "category": "one_already",
+    "arm": "slots",
+    "budget": 320,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "one_already",
+    "arm": "slots",
+    "budget": 520,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "one_already",
+    "arm": "fixed_mean",
+    "budget": 320,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "one_already",
+    "arm": "fixed_mean",
+    "budget": 520,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "one_already",
+    "arm": "open_loop",
+    "budget": 320,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  },
+  {
+    "category": "one_already",
+    "arm": "open_loop",
+    "budget": 520,
+    "n": 12,
+    "success": 12,
+    "alias_stop": 0,
+    "timeout": 0
+  }
+]

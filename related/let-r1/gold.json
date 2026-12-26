@@ -1,0 +1,254 @@
+[
+  {
+    "id": "4d5f2926ae8dcd92",
+    "pair": "C0",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "3bcb91b9e5bbeba20fad3ef0259853f8955b19d8f1d21cc88764b7e2b2804641"
+  },
+  {
+    "id": "811ff201276b0e50",
+    "pair": "C0",
+    "stage": "reveal",
+    "truth": "one",
+    "sha256": "08bc1d618900275d800e891a34d142960030d6a8ee8dad6a614b1f80dcad634f"
+  },
+  {
+    "id": "89f0bc70f8dae3f3",
+    "pair": "C0",
+    "stage": "reveal",
+    "truth": "two",
+    "sha256": "fe22f4cd220990eca4776184acc526233d1ff4bbcd596c712d3d5f5ea601cc67"
+  },
+  {
+    "id": "01654c8426df7458",
+    "pair": "C1",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "6ffd1bc470b3437454aac47bea85991b3a7ed82bd6a6bf61d42b7a2b40ed91d1"
+  },
+  {
+    "id": "a4b53c00a8f14b5e",
+    "pair": "C1",
+    "stage": "reveal",
+    "truth": "one",
+    "sha256": "627a98c4f0b79c787863b98d575971981523d3879da74a12c7117ec15860e76d"
+  },
+  {
+    "id": "715de473e07c8c10",
+    "pair": "C1",
+    "stage": "reveal",
+    "truth": "two",
+    "sha256": "43137891f06f0ee71f5265fd73db334541e02fa109adb1ca318c185f308278e6"
+  },
+  {
+    "id": "211f7306b0cff1ed",
+    "pair": "C2",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "de6c4daa761beeea17ba7a8c34da79485df5fa85e9eba7884b8cbdc5f4c5d92f"
+  },
+  {
+    "id": "d4afc0379988d8cf",
+    "pair": "C2",
+    "stage": "reveal",
+    "truth": "one",
+    "sha256": "2edaff517a49cd962027b57ece420f2f0cb712ae4d7da9ce17f23f2e24fdff86"
+  },
+  {
+    "id": "db66ff2740d0f111",
+    "pair": "C2",
+    "stage": "reveal",
+    "truth": "two",
+    "sha256": "daf9b544fbe620c5cbb673098f367166fd4ef67c7b207a0e57b2ac7ccd493c06"
+  },
+  {
+    "id": "ab3c009a26883a7f",
+    "pair": "C3",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "d45fe66808166a0c7a41780e1282a6c66cd2ef9f0376dfbb90a56db54d30b68e"
+  },
+  {
+    "id": "fccbe5b7641471a8",
+    "pair": "C3",
+    "stage": "reveal",
+    "truth": "one",
+    "sha256": "62cdec7c72c8a83f18934c6a06da424ce08db6111d67cb009f712f712fab5aff"
+  },
+  {
+    "id": "73bc42e95d9d3845",
+    "pair": "C3",
+    "stage": "reveal",
+    "truth": "two",
+    "sha256": "d0dd74c6124d391f87ce70db209f6bab4c6033e80ff1a7df359d7efd570bc4ce"
+  },
+  {
+    "id": "22290862f07cc162",
+    "pair": "C4",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "227eceb80b11a652ecf74d5858b886695b58ee85bdd8959f9b13786830987452"
+  },
+  {
+    "id": "1c135b02aa1a2d69",
+    "pair": "C4",
+    "stage": "reveal",
+    "truth": "one",
+    "sha256": "3c1c3d5f30d614234195a0c361add76fdb258b2638ab01940e6990653f6cb0b7"
+  },
+  {
+    "id": "3291f9905e350989",
+    "pair": "C4",
+    "stage": "reveal",
+    "truth": "two",
+    "sha256": "72c89ff07da8ceb4dd74849b4d3a7925c0589a138f18a7ed7cc03f55741d8a67"
+  },
+  {
+    "id": "4e27ce636228a115",
+    "pair": "C5",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "5761927de276ee0ea10f02cc3aa4a1f4d8c87365f2df0dfb9791856aaf5a8f9d"
+  },
+  {
+    "id": "50639f11a14a2a8a",
+    "pair": "C5",
+    "stage": "reveal",
+    "truth": "one",
+    "sha256": "2ad85ba0091b3ac3b72ab819f592a06c494d29da3d51d4b12de7111cd24ad8cf"
+  },
+  {
+    "id": "209915541d693b69",
+    "pair": "C5",
+    "stage": "reveal",
+    "truth": "two",
+    "sha256": "937dfbed10b842be8e9e4f34e5ff48bc02823bb69d7f7a7906113b5f87683450"
+  },
+  {
+    "id": "07dd6c253a8be999",
+    "pair": "M0",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "f0412887370b5909c7fdb9fcba105f297d830af14b095facd184f4f07b7f118d"
+  },
+  {
+    "id": "25a07bff8539adde",
+    "pair": "M0",
+    "stage": "reveal",
+    "truth": "left",
+    "sha256": "7fab993f3a42e9b0f9e751759c22758989828f2fea02e3477939f790e118df1e"
+  },
+  {
+    "id": "6a291d7a25968941",
+    "pair": "M0",
+    "stage": "reveal",
+    "truth": "right",
+    "sha256": "ae9941a510570351f4935bd8d069a137ef86976b28fe3fccce656282e25f1887"
+  },
+  {
+    "id": "0703c2d225b86c52",
+    "pair": "M1",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "cceed80a4929574d905a2ee16ef19bda6db8e3fa214c00fc28938de2d2cc8003"
+  },
+  {
+    "id": "0f91cc57a41acf4a",
+    "pair": "M1",
+    "stage": "reveal",
+    "truth": "left",
+    "sha256": "1ff31abc11b7bde5dd815aec6307af1afed6e190daf00a58f170b81d50019ab8"
+  },
+  {
+    "id": "e789f51fa3df270f",
+    "pair": "M1",
+    "stage": "reveal",
+    "truth": "right",
+    "sha256": "741e55220c741638c5b10f3d10759c8e08944d6a7052b80051352c28a5763086"
+  },
+  {
+    "id": "4acd32755422b14a",
+    "pair": "M2",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "e963df50bfc95b96aed4ea94718ac6127a5fc4f60e76132c4cefcb9db9e4680e"
+  },
+  {
+    "id": "42ad8ccad5197be2",
+    "pair": "M2",
+    "stage": "reveal",
+    "truth": "left",
+    "sha256": "53c0302e0ca384e159bad16a13b2a4a3f4f56e5995ce70ae94821613cc94b492"
+  },
+  {
+    "id": "8edad8a2406b7173",
+    "pair": "M2",
+    "stage": "reveal",
+    "truth": "right",
+    "sha256": "7b2f9b1fe64637e5c8114e1dfdb8021e1eb3ad31183a9541cced2e1ce430d98e"
+  },
+  {
+    "id": "215befc2d521ba3c",
+    "pair": "M3",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "ca2e01104477f4f7702101e2c014c680c0d3f419ff42c24ebba01496c2875480"
+  },
+  {
+    "id": "63d35e66b4c81d91",
+    "pair": "M3",
+    "stage": "reveal",
+    "truth": "left",
+    "sha256": "d760a089c310ca476e9f003a2f9d626327898bf85110fd42e94efaa2ef1d3656"
+  },
+  {
+    "id": "e7e98c5e1a49a46f",
+    "pair": "M3",
+    "stage": "reveal",
+    "truth": "right",
+    "sha256": "2c258fe23e98a3316b609a19d1f54145dff78cc0996005c7ace7b021e69cf90c"
+  },
+  {
+    "id": "9cdb591e9339a03a",
+    "pair": "M4",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "5a3de0b17691e28089e8ecc61ed03842b6cba9062d299cc8598652a6f6a2fc45"
+  },
+  {
+    "id": "295190e9bc9d42e7",
+    "pair": "M4",
+    "stage": "reveal",
+    "truth": "left",
+    "sha256": "db48dbd95a1df60338d5eebc22f20983a3a099e8913792cf8109d64b2011df65"
+  },
+  {
+    "id": "981128491af3f1c8",
+    "pair": "M4",
+    "stage": "reveal",
+    "truth": "right",
+    "sha256": "0b4a4470efd8439fc2bcb26bfa9931f320a66a077ab56a6ee84c1f1d5b2f90d0"
+  },
+  {
+    "id": "df44f6db9bada145",
+    "pair": "M5",
+    "stage": "shared",
+    "truth": null,
+    "sha256": "a40611822f837e57a3e1f700362e7eeed8868a40b8aca6cebd847367499271ae"
+  },
+  {
+    "id": "ea3d9bb2ce8a219f",
+    "pair": "M5",
+    "stage": "reveal",
+    "truth": "left",
+    "sha256": "103003feb3e87bcf4a01272e379c5952a3763b3a9c033f7e4df5c3f6d65960df"
+  },
+  {
+    "id": "d048c1dc78860e12",
+    "pair": "M5",
+    "stage": "reveal",
+    "truth": "right",
+    "sha256": "4f4fce2c19938060dd249c86d341c275239d3106d257cf1500e4c4c82d264f4c"
+  }
+]

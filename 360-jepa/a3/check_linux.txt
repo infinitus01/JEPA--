@@ -1,0 +1,11 @@
+ZIP integrity and hashes, both commits, frozen plan and method OK
+{'model': 'DINO', 'position_hit': 42, 'position_wrong': 3, 'position_no_answer': 3, 'local_hit': 48, 'true_up': 47, 'true_down': 1, 'wrong_down': 1104, 'wrong_total': 1104, 'mask_geometry_ceiling': 47, 'min_local_margin': 0.0005375651915207058}
+Repeated geometry and masks DINO [(15, '102354', 'fec2f8ec9abc889f'), (38, '301452', '81048780f337b8d5')]
+{'model': 'C', 'position_hit': 48, 'position_wrong': 0, 'position_no_answer': 0, 'local_hit': 48, 'true_up': 16, 'true_down': 32, 'wrong_down': 1104, 'wrong_total': 1104, 'mask_geometry_ceiling': 48, 'min_local_margin': 0.0018637430828595258}
+{'model': 'P', 'position_hit': 47, 'position_wrong': 0, 'position_no_answer': 1, 'local_hit': 48, 'true_up': 30, 'true_down': 18, 'wrong_down': 1104, 'wrong_total': 1104, 'mask_geometry_ceiling': 48, 'min_local_margin': 0.0015374569706796404}
+locations.csv byte-identical
+cases.csv byte-identical
+summary.csv byte-identical
+results.json byte-identical
+Residuals 17280 position decisions 144 position cosines 3360 max abs difference vs stdlib 4.440892098500626e-16
+This regrades decisions. It does not assert bitwise equality of position cosines or reread the tensors.

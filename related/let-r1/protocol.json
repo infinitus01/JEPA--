@@ -1,0 +1,12 @@
+{
+  "revision": "0aa81a0bf9a94407af116fb0e61fa0e6d4fda091",
+  "weightSHA256": "3f3f13b20ff7fa0848c9bd314535b2ebbf9764f919147a094b5c4b1b2de4d12d",
+  "test": "6 count pairs + 6 directional history pairs, shared ambiguous image followed by two alternative reveal images, matched final position",
+  "primary": "LeT official tied_c text readout; score exact first token of one/two or left/right after fixed caption-style prefix. Candidate renormalization only; also record original vocab probability mass, log odds, mixture direction scores and no-image controls",
+  "prompts": {
+    "count": "The image shows",
+    "motion": "The ball moves"
+  },
+  "criteria": "Operational candidate retention both conditional probabilities >=0.1; reveal correctness > chance: >=9/12 on each task; for a pair, both correct direction probability increases strictly from shared input; report pair count separately; no claim video or true calibrated latent future distribution",
+  "scope": "No training, no prompt tuning on test, no access to gold during inference; synthetic contact-sheet motion not native video. Independently score predictions against gold after freezing. No independent agent."
+}
