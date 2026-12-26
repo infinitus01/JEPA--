@@ -27,6 +27,26 @@
 - HOLD：證據不足、精度待核、模型實跑未完成或程序不一致。
 - UNKNOWN：給定資訊不足以作唯一判斷，不以猜測補足。
 
+### How gates are set (R0.1 documentation clarification, 2026-12-26)
+
+**門檻來源：上游指標與獨立驗收不得混用。**
+
+- 上游論文或專案的指標用於理解其原始主張，以及在資料與環境相容時核對重現情況；未重現的上游 benchmark 不作已重現宣告。
+- 我們的獨立驗收依實驗問題設定，例如觀測等價、排名、唯一辨識、角度殘差與負對照。先固定資料分割、讀出方式與判分規則，再依規則評估；若歷史紀錄不足以證明預先凍結，標註該限制，不補稱已有事前註冊。
+- HOLD 代表指定主張仍缺充分證據（例如精度不足、環境未重現或未做真機測試）；它既不是通過，也不是宣告整個模型無能力。FAIL 僅限已實際執行而未通過的指定條件。
+
+**例：360°-JEPA R5-E（獨立精度驗收，不是上游論文的合格判準）。** [R5-E 報告](360-jepa/r5e/R5E_zh-TW.md) 記錄三折場景隔離、共用讀出器、校準資料限定與固定 2° 光線角殘差門檻。下表的 48 題均為唯一題；「精度」要求候選為唯一正解且正解光線殘差 ≤2°，不是 Top-1 命中率。
+
+| 模型 | Top-1 | 唯一且正解光線殘差 ≤2° | 打亂校準光點位置（Top-1 負對照） |
+| --- | ---: | ---: | ---: |
+| JEPA-C | 47/48 | 5/48 | 4/48 |
+| JEPA-P | 48/48 | 5/48 | 1/48 |
+| DINOv3-L | 48/48 | 4/48 | 0/48 |
+
+高排名與打亂負對照的明顯落差支持在此資料與讀出方式下存在可讀方向訊息，但不能證明精準定位、任意新場景泛化或模型原生理解。判定：**HOLD: precision**。原始全圖相關分數不具有角度單位，不能直接套用 2° 門檻。歷史測試使用已封存特徵，並非此次重新跑模型。
+
+**English note.** Our HOLD decision is tied to the evidence required for the particular claim, not automatically to the upstream benchmark. R5-E used a fixed independent 2° correct-ray-residual gate with scene-isolated calibration. Near-perfect ranking contrasted with low precision pass counts and a shuffled-calibration negative control. We therefore retain evidence of readable direction-related information while withholding the stronger precise-localization claim. This is a documentation-only revision; it does not change the experimental data or retrospectively assert preregistration.
+
 ## Provenance and reproduction
 `PROVENANCE.json` 為每個選入檔案保存來源封存名稱、原成員、來源 SHA-256 與資料 SHA-256。 `SHA256SUMS.txt` 可用 `sha256sum -c SHA256SUMS.txt` 核對本版。不把數據檔存在等同於已獨立驗證全部底層模型推論。合成研究和模型實測資料分開；繼續擴充時用新版本、新場景與預先凍結判準。
 
